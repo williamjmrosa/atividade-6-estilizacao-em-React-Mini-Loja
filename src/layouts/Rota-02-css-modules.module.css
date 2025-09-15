@@ -1,0 +1,17 @@
+/* Estilos para o container da rota de CSS Modules */
+.containerModules {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+
+/* No CSS Modules, usamos :global() para atingir seletores fora do escopo do componente */
+:global(.light) .containerModules {
+    background-color: #f0f2f5;
+    color: #1a1a1a;
+}
+
+:global(.dark) .containerModules {
+    background-color: #121212;
+    color: #e0e0e0;
+}

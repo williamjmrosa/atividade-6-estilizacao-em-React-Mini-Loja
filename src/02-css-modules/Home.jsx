@@ -14,7 +14,7 @@ export default function HomeModule() {
     }, []);
 
     return (
-        <div>
+        <div className={gridStyles.container}>
             <p>Bem-vindo à nossa mini loja (CSS Modules)</p>
 
             {carregando ? (
