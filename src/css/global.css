@@ -2,7 +2,6 @@ body {
     margin: 0;
     padding: 0;
 }
-/* --- GERAL E RESET --- */
 .css-global-scope * {
     margin: 0;
     padding: 0;
@@ -13,24 +12,20 @@ body {
     margin: 1rem;
 }
 
-/* --- CONTÊINER PRINCIPAL DA ROTA (SUBSTITUI O BODY) --- */
-/* ESTILOS PADRÃO (LIGHT MODE) */
 .css-global-scope {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f0f2f5; /* Fundo cinza claro para destacar os cards */
-    color: #1a1a1a;            /* Texto escuro */
-    min-height: 100vh;         /* Garante que o fundo ocupe toda a altura da tela */
-    transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out; /* Transição suave */
+    background-color: #f0f2f5;
+    color: #1a1a1a;  
+    min-height: 100vh;
+    transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
 }
 
-/* ESTILOS DO DARK MODE */
 .dark .css-global-scope {
-    background-color: #121212; /* Fundo escuro padrão */
-    color: #e0e0e0;            /* Texto claro */
+    background-color: #121212;
+    color: #e0e0e0;
 }
 
 
-/* --- NAVBAR (MENU) --- */
 .css-global-scope .menu {
     position: sticky;
     top: 0;
@@ -94,7 +89,6 @@ body {
     color: #58a6ff !important;
 }
 
-/* --- GRID DE PRODUTOS --- */
 .css-global-scope .cards {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -104,7 +98,6 @@ body {
     margin: 0 auto;
 }
 
-/* --- BREAKPOINTS RESPONSIVOS --- */
 @media (max-width: 1024px) {
     .css-global-scope .cards {
         grid-template-columns: repeat(3, 1fr);
@@ -124,7 +117,6 @@ body {
     }
 }
 
-/* --- O CARD PRINCIPAL --- */
 .css-global-scope .product-card {
     background-color: #ffffff;
     border-radius: 12px;
@@ -149,7 +141,6 @@ body {
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
 }
 
-/* --- IMAGEM DO PRODUTO --- */
 .css-global-scope .product-image {
     aspect-ratio: 1 / 1;
 }
@@ -162,7 +153,6 @@ body {
     aspect-ratio: 1 / 1;
 }
 
-/* --- INFORMAÇÕES DO PRODUTO (CONTÊINER) --- */
 .css-global-scope .product-info {
     padding: 20px;
     display: flex;
@@ -170,14 +160,13 @@ body {
     flex-grow: 1; 
 }
 
-/* --- ELEMENTOS DENTRO DO CARD --- */
 .css-global-scope .product-title {
     font-size: 1.1rem;
     font-weight: 600;
     margin: 0 0 10px 0;
     color: #333;
     line-height: 1.4;
-    height: 3.08em; /* 1.1rem * 1.4 * 2 linhas */
+    height: 3.08em;
     overflow: hidden;
     text-overflow: ellipsis;
     display: -webkit-box;
@@ -189,14 +178,12 @@ body {
     color: #f1f1f1;
 }
 
-/* --- TAG DE PRODUTO (VERSÃO EM FLUXO NORMAL) --- */
 
 .css-global-scope .product-tag {
-    /* Faz com que se comporte como um bloco mas sem ocupar a largura toda */
     display: inline-block; 
     padding: 5px 12px;
-    margin-bottom: 16px; /* Espaço entre a tag e o preço abaixo */
-    border-radius: 999px;  /* Bordas totalmente arredondadas (efeito pílula) */
+    margin-bottom: 16px;
+    border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 700;
     line-height: 1;
@@ -204,26 +191,24 @@ body {
     width: fit-content;
 }
 
-/* --- VARIAÇÕES DE COR (TEMA CLARO) --- */
 .css-global-scope .product-tag.novo {
-    background-color: #e0f2fe; /* Azul bem claro */
+    background-color: #e0f2fe;
     color: #0c54a3;
 }
 
 .css-global-scope .product-tag.promo {
-    background-color: #ffe4e6; /* Vermelho bem claro */
+    background-color: #ffe4e6;
     color: #b91c1c;
 }
 
 
-/* --- VARIAÇÕES DE COR (TEMA ESCURO) --- */
 .dark .css-global-scope .product-tag.novo {
-    background-color: #3b82f6; /* Azul mais vivo */
+    background-color: #3b82f6;
     color: #ffffff;
 }
 
 .dark .css-global-scope .product-tag.promo {
-    background-color: #ef4444; /* Vermelho mais vivo */
+    background-color: #ef4444;
     color: #ffffff;
 }
 
@@ -255,7 +240,6 @@ body {
     color: #58a6ff;
 }
 
-/* --- BOTÃO "ADICIONAR AO CARRINHO" --- */
 .css-global-scope .add-to-cart-btn {
     width: 100%;
     padding: 12px;
@@ -282,7 +266,6 @@ body {
     background-color: #79b8ff;
 }
 
-/* --- SKELETON LOADING --- */
 .css-global-scope .skeleton {
     background-color: #e0e0e0;
     border-radius: 8px;
@@ -303,7 +286,7 @@ body {
 }
 
 .css-global-scope .skeleton-card .product-info {
-    flex-grow: 0; /* Desativa o grow para o skeleton não se esticar */
+    flex-grow: 0;
 }
 
 .css-global-scope .skeleton-image {
@@ -318,7 +301,7 @@ body {
 }
 
 .css-global-scope .skeleton-description {
-    height: 3em; /* Aproximadamente 2 linhas */
+    height: 3em;
     width: 100%;
     margin-bottom: 16px;
 }
@@ -330,6 +313,6 @@ body {
 }
 
 .css-global-scope .skeleton-button {
-    height: 45px; /* Altura do botão */
+    height: 45px;
     width: 100%;
 }
