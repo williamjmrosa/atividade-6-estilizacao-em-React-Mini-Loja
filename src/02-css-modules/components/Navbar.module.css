@@ -1,0 +1,60 @@
+.menu {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    transition: background-color 0.25s ease-in-out;
+}
+
+.menu ul li{
+    list-style: none;
+}
+
+.menuContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.menuActions {
+    display: flex;
+    align-items: center;
+}
+
+.navLink {
+    text-decoration: none;
+    font-weight: 500;
+    padding: 1rem;
+    display: block;
+}
+
+.themeToggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+
+.cartBadge {
+    padding: 1rem;
+}
+
+:global(.light) .menu {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+:global(.light) .navLink { color: #333; }
+:global(.light) .navLink:hover { color: #007bff; }
+:global(.light) .active { color: #007bff !important; }
+
+:global(.dark) .menu {
+    background-color: #1e1e1e;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+:global(.dark) .navLink { color: #e0e0e0; }
+:global(.dark) .navLink:hover { color: #58a6ff; }
+:global(.dark) .active { color: #58a6ff !important; }

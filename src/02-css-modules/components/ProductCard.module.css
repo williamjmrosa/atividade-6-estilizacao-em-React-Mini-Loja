@@ -1,0 +1,114 @@
+.productCard {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.productCard:hover {
+    transform: translateY(-5px);
+}
+
+.productImage {
+    aspect-ratio: 1 / 1;
+}
+
+.productImage img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: fill;
+    aspect-ratio: 1 / 1;
+}
+
+.productInfo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.productTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+    line-height: 1.4;
+    height: 3.08em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.productDescription {
+    font-size: 0.875rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    flex-grow: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.productPrice {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.productTag {
+    display: inline-block;
+    padding: 5px 12px;
+    margin-bottom: 16px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    width: fit-content;
+}
+
+.addToCartBtn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+:global(.light) .productCard {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+:global(.light) .productCard:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+:global(.light) .productTitle { color: #333; }
+:global(.light) .productDescription { color: #666; }
+:global(.light) .productPrice { color: #007bff; }
+:global(.light) .addToCartBtn { background-color: #007bff; color: #ffffff; }
+:global(.light) .addToCartBtn:hover { background-color: #0056b3; }
+:global(.light) .novo { background-color: #e0f2fe; color: #0c54a3; }
+:global(.light) .promo { background-color: #ffe4e6; color: #b91c1c; }
+
+:global(.dark) .productCard {
+    background-color: #2a2a2a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+:global(.dark) .productCard:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+:global(.dark) .productTitle { color: #f1f1f1; }
+:global(.dark) .productDescription { color: #b0b0b0; }
+:global(.dark) .productPrice { color: #58a6ff; }
+:global(.dark) .addToCartBtn { background-color: #58a6ff; color: #121212; }
+:global(.dark) .addToCartBtn:hover { background-color: #79b8ff; }
+:global(.dark) .novo { background-color: #3b82f6; color: #ffffff; }
+:global(.dark) .promo { background-color: #ef4444; color: #ffffff; }
