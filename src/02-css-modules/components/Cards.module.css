@@ -1,3 +1,7 @@
+.container {
+    padding: 2rem;
+}
+
 .cardsGrid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
