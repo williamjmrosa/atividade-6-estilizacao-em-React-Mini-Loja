@@ -40,6 +40,17 @@ export default function ProductCard({ produto }) {
                 <p className={`mt-4 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full self-start ${tagClasses[produto.tag.toLowerCase()]}`}>
                     {produto.tag}
                 </p>
+                <div className="mt-2 mb-3 flex items-center">
+                    <div className="text-4xl text-yellow-400">
+                        {'★'.repeat(Math.floor(produto.rating))}
+                    </div>
+                    <div className="text-4xl text-slate-300 dark:text-slate-600">
+                        {'★'.repeat(5 - Math.floor(produto.rating))}
+                    </div>
+                    <span className="ml-2 text-sm text-slate-500 dark:text-slate-400">
+                        {produto.rating}
+                    </span>
+                </div>
                 <p className="mt-4 text-2xl font-bold text-slate-900 dark:text-white">R$ {produto.preco.toFixed(2)}</p>
                 <button
                     onClick={handleAddToCart}

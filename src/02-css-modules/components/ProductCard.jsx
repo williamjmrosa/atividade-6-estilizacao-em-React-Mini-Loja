@@ -25,6 +25,11 @@ export default function ProductCard({ produto }) {
                 <h3 className={styles.productTitle}>{produto.nome}</h3>
                 <p className={styles.productDescription}>{produto.descricao}</p>
                 <p className={tagClassName}>{produto.tag}</p>
+                <div className={styles.productRating}>
+                    {'★'.repeat(Math.round(produto.rating))}
+                    {'☆'.repeat(5 - Math.round(produto.rating))}
+                    <span className={styles.ratingValue}> {produto.rating}</span>
+                </div>
                 <p className={styles.productPrice}>R$ {produto.preco.toFixed(2)}</p>
                 <button
                     className={styles.addToCartBtn}

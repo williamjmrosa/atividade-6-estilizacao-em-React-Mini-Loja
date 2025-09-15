@@ -24,6 +24,11 @@ export default function ProductCard({ produto }) {
                 <h3 className="product-title">{produto.nome}</h3>
                 <p className="product-description">{produto.descricao}</p>
                 <p className={"product-tag " + produto.tag.toLowerCase()}>{produto.tag}</p>
+                <div className="product-rating">
+                    {'★'.repeat(Math.floor(produto.rating))}
+                    {'☆'.repeat(5 - Math.floor(produto.rating))}
+                    <span className="rating-value"> {produto.rating}</span>
+                </div>
                 <p className="product-price">R$ {produto.preco.toFixed(2)}</p>
                 <button
                     className="add-to-cart-btn"
