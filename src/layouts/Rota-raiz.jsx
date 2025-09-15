@@ -4,11 +4,11 @@ import Navbar from "../components/Navbar";
 
 export default function RotaRaiz() {
     return (
-        <div className="container mx-auto">
-            <Navbar />
+        <div>
 
             <main>
                 <Outlet />
+                <Navbar />
             </main>
         </div>
     );

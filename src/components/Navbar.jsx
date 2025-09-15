@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom"
 export default function Navbar(){
 
     return(
-        <nav className="menu-raiz ">
+        <nav className="menu-raiz m-5">
             <ul className="flex flex-row justify-between">
                 <li>
                     <NavLink to="/01-css-global">CSS Global</NavLink>
