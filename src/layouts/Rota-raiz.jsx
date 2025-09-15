@@ -8,8 +8,11 @@ export default function RotaRaiz() {
 
             <main>
                 <Outlet />
-                <Navbar />
             </main>
+            <div className="sticky bottom-0 w-full div-menu-raiz">
+                <Navbar />
+            </div>
+            
         </div>
     );
 }
