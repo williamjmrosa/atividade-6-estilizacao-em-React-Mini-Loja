@@ -9,7 +9,7 @@ body {
 }
 
 .css-global-scope main{
-    margin: 1rem;
+    padding: 1rem;
 }
 
 .css-global-scope {
@@ -315,4 +315,40 @@ body {
 .css-global-scope .skeleton-button {
     height: 45px;
     width: 100%;
+}
+
+.css-global-scope .product-rating {
+    margin-bottom: 12px;
+    color: #facc15;
+    font-size: 2.1rem;
+}
+
+.css-global-scope .rating-value {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #666;
+    margin-left: 8px;
+}
+
+.dark .css-global-scope .rating-value {
+    color: #b0b0b0;
+}
+
+.div-menu-raiz{
+    position: sticky;
+    bottom: 0;
+    z-index: 999;
+    background-color: #a5a5a5;
+    padding: 0.1rem;
+    transition: background-color 0.25s ease-in-out;
+    font-weight: bold;
+}
+
+.div-menu-raiz .active{
+    color: #007bff !important;
+}
+
+.dark .div-menu-raiz{
+    background-color: #121212;
+    color: #e0e0e0;
 }
