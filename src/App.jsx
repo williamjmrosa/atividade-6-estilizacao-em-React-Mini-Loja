@@ -8,6 +8,7 @@ import NotFound from './01-css-global/NotFound'
 import Home from './01-css-global/Home'
 import HomeModule from './02-css-modules/Home'
 import HomeTailwind from './03-tailwind/Home'
+import HomeStyledComponents from './04-styled-components/Home'
 import { CarrinhoContext } from './context/CarrinhoContext'
 import { useMemo, useState } from 'react'
 import ListaProdutos from './Produtos/listaProdutos'
@@ -36,7 +37,9 @@ function App() {
               <Route index element={<HomeTailwind />}/>
               <Route path='*' element={<NotFound />}/>
             </Route>
-            <Route path='/04-styled-components' element={<RotaStyledComponents />}/>
+            <Route path='/04-styled-components' element={<RotaStyledComponents />}>
+              <Route index element={<HomeStyledComponents/>} />
+            </Route>
             <Route path='*' element={<NotFound />}/>
           </Route>
           
